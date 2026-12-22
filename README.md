@@ -1,6 +1,8 @@
 # Welcome to my GitHub! 👋
 
-Combining my role as an IT Assistant in Radio Services at Grupa ZPR Media with Master's studies in Electronics and Telecommunications at Poznan University of Technology. I am also an active member of the Spectrum Science Club, focusing on radiocommunications. My primary areas of interest include **mobile networks, radio propagation, antenna design, and satellite communications.**
+I am a Master's student in Electronics and Telecommunications at Poznan University of Technology, working as an IT Assistant in Radio Services at Grupa ZPR Media. I am also an active member of the Spectrum Science Club, focusing on radiocommunications.
+
+My primary areas of interest include 5G and future mobile networks, Non-Terrestrial Networks (NTN), satellite communications, radio propagation, and antenna design.
 
 Here you can find my projects.
 
