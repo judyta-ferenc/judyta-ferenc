@@ -22,13 +22,6 @@ Here you can find my projects.
 * **[LTE Band 38 Coverage Simulation using Altair WinProp](https://github.com/judyta-ferenc/LTE-B38-PUT-Campus-WinProp)**
   * LTE Band 38 (2600 MHz) coverage simulation of a Plus base station near the Poznan University of Technology campus, comparing SISO and MIMO configurations to evaluate network performance and accuracy against real measurements.
 
-* **[5G NR3500 Coverage Simulation using Altair WinProp](https://github.com/judyta-ferenc/5G-NR3500-PUT-Campus-WinProp)**
-  * 5G NR (3500 MHz) coverage simulation of two Orange/T-Mobile base station sites near the Poznan University of Technology campus, analyzing signal strength, downlink throughput, and cell coverage.
- 
-* **5G SA Virtual Lab**
-  * A virtual 5G Standalone testbed based on Open5GS and UERANSIM for simulating UE-gNB-5GC connectivity, analyzing 5G protocols, and performing network performance experiments.
-  * Status: In progress
-
 ---
 
 ### 📬 Connect with me
