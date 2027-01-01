@@ -22,9 +22,9 @@ Here you can find my projects.
 * **[LTE Band 38 Coverage Simulation using Altair WinProp](https://github.com/judyta-ferenc/LTE-B38-PUT-Campus-WinProp)**
   * LTE Band 38 (2600 MHz) coverage simulation of a Plus base station near the Poznan University of Technology campus, comparing SISO and MIMO configurations to evaluate network performance and accuracy against real measurements.
 
-* **OpenAirInterface – RAM Optimization**
+* **OpenAirInterface - RAM Optimization**
   * Configuration-dependent LLR buffer allocation in the OpenAirInterface 5G NR gNB, aimed at reducing RAM consumption while preserving PHY functionality and processing performance.
-  * **Status:** In progress – functional and performance validation pending.
+  * **Status:** In progress - functional and performance validation pending.
     
 ---
 
